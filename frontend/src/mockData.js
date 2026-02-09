@@ -1,4 +1,4 @@
-// Mock data for Instagram clone
+// Mock data for Barangram
 
 export const currentUser = {
   id: 1,

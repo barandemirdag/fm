@@ -12,7 +12,7 @@ const Sidebar = ({ activeView, setActiveView }) => {
   return (
     <div className="w-64 bg-gray-800 border-r border-gray-700 flex flex-col">
       <div className="p-4 border-b border-gray-700">
-        <h1 className="text-xl font-bold text-blue-400">FMRTE 26</h1>
+        <h1 className="text-xl font-bold text-blue-400">Editor FM</h1>
         <p className="text-xs text-gray-400 mt-1">Football Manager Editor</p>
       </div>
       

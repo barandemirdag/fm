@@ -3,7 +3,7 @@ import { ArrowLeft, Save, User, TrendingUp, Zap } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
-import { toast } from '../ui/use-toast';
+import { toast } from '../../hooks/use-toast';
 
 const PlayerEditor = ({ player, teams, onUpdate, onBack }) => {
   const [editedPlayer, setEditedPlayer] = useState({ ...player });

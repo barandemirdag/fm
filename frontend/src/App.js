@@ -5,6 +5,7 @@ import PlayerDatabase from './components/fm/PlayerDatabase';
 import PlayerEditor from './components/fm/PlayerEditor';
 import TeamEditor from './components/fm/TeamEditor';
 import { players as initialPlayers, teams as initialTeams } from './fmData';
+import { Toaster } from './components/ui/toaster';
 
 function App() {
   const [activeView, setActiveView] = useState('players');
@@ -82,6 +83,7 @@ function App() {
       <div className="flex-1 overflow-hidden">
         {renderContent()}
       </div>
+      <Toaster />
     </div>
   );
 }

@@ -3,7 +3,7 @@ import { ArrowLeft, Save, Shield, DollarSign, TrendingUp, Users } from 'lucide-r
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
-import { toast } from '../ui/use-toast';
+import { toast } from '../../hooks/use-toast';
 
 const TeamEditor = ({ team, players, onUpdate, onBack }) => {
   const [editedTeam, setEditedTeam] = useState({ ...team });
